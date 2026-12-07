@@ -1,6 +1,6 @@
-# EveZen - Premium Event Management Portal
+# FestivoHub - Premium Event Management Portal
 
-EveZen is a modern, responsive, full-stack web application designed for universities and organizations to seamlessly manage events, ticketing, roles, and automated attendance tracking. Built with a premium SaaS-style interface, EveZen provides dedicated workflows for Administrators, Students, Faculty, and Supporting Staff.
+FestivoHub is a modern, responsive, full-stack web application designed for universities and organizations to seamlessly manage events, ticketing, roles, and automated attendance tracking. Built with a premium SaaS-style interface, FestivoHub provides dedicated workflows for Administrators, Students, Faculty, and Supporting Staff.
 
 ## 🚀 Key Features
 
